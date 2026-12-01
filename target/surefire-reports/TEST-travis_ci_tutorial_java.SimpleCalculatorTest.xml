@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="travis_ci_tutorial_java.SimpleCalculatorTest" time="0.063" tests="3" errors="0" skipped="0" failures="0" flakes="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="travis_ci_tutorial_java.SimpleCalculatorTest" time="0.164" tests="4" errors="1" skipped="0" failures="0" flakes="0">
   <properties>
     <property name="java.specification.version" value="25"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
@@ -11,7 +11,7 @@
     <property name="java.vm.specification.version" value="25"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="/usr/local/sdkman/candidates/java/25.0.5.0+2-ms/lib"/>
-    <property name="sun.java.command" value="/workspaces/Travis412/target/surefire/surefirebooter-20261201164752141_3.jar /workspaces/Travis412/target/surefire 2026-12-01T16-47-51_934-jvmRun1 surefire-20261201164752141_1tmp surefire_0-20261201164752141_2tmp"/>
+    <property name="sun.java.command" value="/workspaces/Travis412/target/surefire/surefirebooter-20261201164858719_3.jar /workspaces/Travis412/target/surefire 2026-12-01T16-48-58_434-jvmRun1 surefire-20261201164858719_1tmp surefire_0-20261201164858719_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="test" value="SimpleCalculatorTest"/>
     <property name="surefire.test.class.path" value="/workspaces/Travis412/target/test-classes:/workspaces/Travis412/target/classes:/home/codespace/.m2/repository/junit/junit/4.13.1/junit-4.13.1.jar:/home/codespace/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar"/>
@@ -27,7 +27,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
-    <property name="surefire.real.class.path" value="/workspaces/Travis412/target/surefire/surefirebooter-20261201164752141_3.jar"/>
+    <property name="surefire.real.class.path" value="/workspaces/Travis412/target/surefire/surefirebooter-20261201164858719_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="25.0.5.0.2+1-LTS"/>
     <property name="user.name" value="codespace"/>
@@ -55,7 +55,14 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="69.0"/>
   </properties>
-  <testcase name="testAdd" classname="travis_ci_tutorial_java.SimpleCalculatorTest" time="0.028"/>
-  <testcase name="testMinus" classname="travis_ci_tutorial_java.SimpleCalculatorTest" time="0.001"/>
-  <testcase name="testMultiply" classname="travis_ci_tutorial_java.SimpleCalculatorTest" time="0.003"/>
+  <testcase name="testAdd" classname="travis_ci_tutorial_java.SimpleCalculatorTest" time="0.069"/>
+  <testcase name="testMinus" classname="travis_ci_tutorial_java.SimpleCalculatorTest" time="0.004"/>
+  <testcase name="testDivide" classname="travis_ci_tutorial_java.SimpleCalculatorTest" time="0.03">
+    <error message="Cannot divide by zero" type="java.lang.ArithmeticException"><![CDATA[java.lang.ArithmeticException: Cannot divide by zero
+	at travis_ci_tutorial_java.SimpleCalculator.divide(SimpleCalculator.java:18)
+	at travis_ci_tutorial_java.SimpleCalculatorTest.testDivide(SimpleCalculatorTest.java:30)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+]]></error>
+  </testcase>
+  <testcase name="testMultiply" classname="travis_ci_tutorial_java.SimpleCalculatorTest" time="0.005"/>
 </testsuite>
