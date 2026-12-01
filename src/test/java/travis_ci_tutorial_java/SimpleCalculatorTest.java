@@ -21,7 +21,7 @@ public class SimpleCalculatorTest {
 	@Test
 	public void testMultiply() {
 		SimpleCalculator calc = new SimpleCalculator();
-		assertEquals(calc.multiply(4, 3), 1);
+		assertEquals(calc.multiply(4, 3), 12);
 	}
 }
 
