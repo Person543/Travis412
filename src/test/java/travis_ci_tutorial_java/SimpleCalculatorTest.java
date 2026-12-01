@@ -33,7 +33,7 @@ public class SimpleCalculatorTest {
 	@Test(expected = ArithmeticException.class)
 	public void testDivideByZero() {
 		SimpleCalculator calc = new SimpleCalculator();
-		calc.divide(5, 2);
+		calc.divide(5, 0);
 	}
 }
 
